@@ -1,0 +1,90 @@
+/* Paleta i kroje te same co na stronie zbiorczej silksong-mody. */
+:root{--otchlan:#050d10;--gleb:#0a181c;--kosc:#efe8d6;--kosc2:#c3cfcb;--dzwon:#d8b25a;--romb:#ffcc59;--linia:rgba(239,232,214,.16);
+  --bok:clamp(1.25rem,5vw,5rem);--tytul:"Cinzel","Trajan Pro",Georgia,serif;--tekst:"Alegreya Sans","Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--otchlan);color:var(--kosc);font:400 1.25rem/1.5 var(--tekst)}
+h1,h2,h3{font-family:var(--tytul);font-weight:500;letter-spacing:.02em;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6vw,5rem)}
+h2{font-size:clamp(1.8rem,3vw,2.5rem)}
+h3{font-size:1.35rem}
+p{margin:0 0 1rem;max-width:58ch}
+a{color:var(--dzwon)}
+img{display:block;width:100%;height:auto}
+:focus-visible{outline:2px solid var(--dzwon);outline-offset:4px}
+kbd{font:500 1rem/1 var(--tekst);display:inline-block;min-width:1.9em;text-align:center;padding:.35em .5em;border:1px solid var(--kosc2);border-radius:5px;color:var(--kosc)}
+.drobne{color:var(--kosc2);font-size:1.08rem;line-height:1.45}
+
+.gora{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:min(92vh,56rem);padding:1.4rem var(--bok) clamp(2rem,7vh,5rem);overflow:hidden}
+.tlo{position:absolute;inset:0;height:100%;object-fit:cover;object-position:72% 50%;z-index:-2}
+.gora::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,13,16,.93) 0,rgba(5,13,16,.8) 32%,rgba(5,13,16,0) 62%),linear-gradient(0deg,var(--otchlan),rgba(5,13,16,0) 30%),linear-gradient(180deg,rgba(5,13,16,.75),rgba(5,13,16,0) 20%)}
+.pasek{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 2rem}
+.pasek a{color:var(--kosc);text-decoration:none;padding:.3rem 0;border-bottom:1px solid transparent}
+.pasek a:hover,.jezyki a[aria-current]{border-color:var(--dzwon)}
+.jezyki{display:flex;gap:1.4rem}
+.tytul{margin-block:auto;max-width:31rem;padding-top:3rem}
+.lead{margin:1.2rem 0 2rem;font-size:1.45rem;line-height:1.35}
+.akcja{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.8rem}
+.btn{display:inline-block;background:var(--kosc);color:var(--otchlan);font-weight:700;font-size:1.35rem;text-decoration:none;padding:1rem 2.2rem;border-radius:2px}
+.btn:hover{background:#fff}
+
+main section{max-width:90rem;margin-inline:auto;padding:clamp(2.5rem,7vh,5rem) var(--bok)}
+.opcje{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:2rem clamp(2rem,6vw,6rem);align-items:center}
+.opcje h2{margin-bottom:1.2rem}
+.panel{list-style:none;margin:0;padding:0;font-family:var(--tytul)}
+.panel a{position:relative;display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem;padding:.5rem 0;color:var(--kosc);text-decoration:none;font-size:1.3rem;line-height:1.3}
+.panel svg{position:absolute;left:-3.1rem;top:.75rem;width:2.4rem;height:1.2rem;fill:var(--kosc);opacity:0}
+.panel a:hover svg,.panel a:focus-visible svg{opacity:1}
+.panel b,.panel i{font-weight:400;font-style:normal;font-size:1.1rem;white-space:nowrap}
+.panel b{color:var(--romb)}
+.panel i{color:var(--kosc2)}
+
+.para{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:2rem clamp(2rem,5vw,4.5rem);align-items:center}
+.para h2,.waska h2{margin-bottom:1.1rem}
+.para h3{margin:1.4rem 0 .4rem}
+.para img{border:1px solid var(--linia)}
+.odwrotnie{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr)}
+.odwrotnie img{order:1}
+.klawisze{margin:1.4rem 0}
+.klawisze div{display:grid;grid-template-columns:7.4rem 1fr;gap:1rem;margin-bottom:.7rem}
+.klawisze dt{white-space:nowrap}
+.klawisze dd{margin:0}
+main .waska{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:.5rem clamp(2rem,5vw,4.5rem);align-items:start}
+.waska p{font-size:1.45rem;line-height:1.4}
+
+.mapa-glowa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:1rem clamp(2rem,5vw,4.5rem);align-items:end;margin-bottom:1.8rem}
+.spoiler{margin:0;color:var(--romb);font-weight:500}
+.mapa img{border:1px solid var(--linia)}
+.legenda{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem clamp(2rem,5vw,4.5rem);margin-top:1.8rem}
+.legenda>div{display:grid;grid-template-columns:2.6rem 1fr;gap:.5rem 1rem;align-items:center}
+.legenda>div p{grid-column:2;margin:0}
+.legenda .drobne{grid-column:1/-1;max-width:80ch;margin:0}
+.znak{display:block;width:2.6rem;height:1.7rem}
+.nitki{border:2px solid #7f8545;background:repeating-linear-gradient(45deg,#1f2114 0 5px,#575a46 5px 6.5px)}
+.romb{width:1.25rem;height:1.25rem;background:var(--romb);transform:rotate(45deg);justify-self:center}
+
+.instalacja{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.5rem clamp(2rem,6vw,6rem);align-items:start}
+ol{margin:1.6rem 0;padding-left:1.4rem}
+li{margin-bottom:.8rem;padding-left:.4rem;max-width:54ch}
+.panel li{margin:0;padding:0;max-width:none}
+.instalacja dl{margin:.4rem 0 0}
+.instalacja dt{font-weight:700;font-size:1.35rem}
+.instalacja dd{margin:0 0 1.1rem;color:var(--kosc2);max-width:54ch}
+
+footer{border-top:1px solid var(--linia);padding:2.2rem var(--bok) 2.5rem;color:var(--kosc2);font-size:1.1rem}
+footer h2{font-size:1.5rem;color:var(--kosc);margin-bottom:.8rem}
+footer p{margin:0 0 .8rem;max-width:80ch}
+footer .linki{display:flex;flex-wrap:wrap;gap:.4rem 1.8rem;max-width:none}
+
+@media (max-width:900px){
+  .opcje,.para,.odwrotnie,main .waska,.mapa-glowa,.legenda,.instalacja{grid-template-columns:minmax(0,1fr)}
+  .odwrotnie img{order:0}
+  .para img,.mapa img{width:calc(100% + 2*var(--bok));max-width:none;margin-inline:calc(-1*var(--bok));border-inline:0}
+  .panel svg{display:none}
+  .gora{min-height:0;padding-bottom:2rem}
+  .tlo{height:27rem;object-position:69% 50%}
+  .gora::after{background:linear-gradient(180deg,rgba(5,13,16,.75),rgba(5,13,16,0) 7rem,rgba(5,13,16,0) 14rem,var(--otchlan) 26.5rem)}
+  .tytul{padding-top:18.5rem;margin-block:0}
+}
+@media (max-width:480px){.panel a{font-size:1.08rem;gap:1rem}.panel b,.panel i{font-size:1rem}.btn{padding-inline:1.6rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

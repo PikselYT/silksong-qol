@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quality of Life, a Silksong mod</title>
+<meta name="description" content="Return to your last bench from the pause menu, switch tool loadouts, speed up dialogue and mark finished rooms on the map in Hollow Knight: Silksong.">
+<link rel="canonical" href="https://pikselyt.github.io/silksong-qol/">
+<link rel="alternate" hreflang="en" href="https://pikselyt.github.io/silksong-qol/">
+<link rel="alternate" hreflang="pl" href="https://pikselyt.github.io/silksong-qol/pl/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pikselyt.github.io/silksong-qol/">
+<meta property="og:title" content="Quality of Life, a Silksong mod">
+<meta property="og:description" content="Return to Bench, tool loadouts, fast dialogue and map marks. Each has its own switch in the game menu.">
+<meta property="og:image" content="https://pikselyt.github.io/silksong-qol/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/ikona.svg" type="image/svg+xml">
+<script>
+// Pierwsze wejście: polska przeglądarka dostaje polską stronę. Potem liczy się wybór z przełącznika.
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem("jezyk"); } catch (e) {}
+  if (!saved && /^pl/i.test(navigator.language)) location.replace("pl/" + location.hash);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="grot" viewBox="0 0 48 24"><path d="M0 12C14 11 22 8 30 1c-1 5 0 8 4 9l14 2-14 2c-4 1-5 4-4 9C22 16 14 13 0 12Z"/></symbol></svg>
+
+<header class="gora">
+  <img class="tlo" src="img/lawka.jpg" alt="" width="1600" height="900" fetchpriority="high">
+  <div class="pasek">
+    <a href="https://pikselyt.github.io/silksong-mody/">All Silksong mods</a>
+    <nav class="jezyki" aria-label="Language"><a href="./" data-jezyk="en" lang="en" aria-current="page">English</a><a href="pl/" data-jezyk="pl" lang="pl">Polski</a></nav>
+  </div>
+  <div class="tytul">
+    <h1>Quality of Life</h1>
+    <p class="lead">A mod for Hollow Knight: Silksong. Less walking back, less waiting, a map that remembers what you have finished.</p>
+    <p class="akcja"><a class="btn" href="https://github.com/PikselYT/silksong-mody/releases/latest/download/SilksongMody.exe">Download installer</a><a href="https://github.com/PikselYT/silksong-qol/releases/latest">Only this mod</a></p>
+    <p class="drobne">For Windows, GOG and Steam versions of the game. In the installer, tick Quality of Life.</p>
+  </div>
+</header>
+
+<main>
+<section class="opcje" aria-labelledby="opcje">
+  <div class="opcje-tekst">
+    <h2 id="opcje">Every part has its own switch</h2>
+    <p>This is how it looks right after installing: two things are on, and you turn on the rest yourself in the game under Mods > Quality of Life. Changes work at once. To play without the mod for a while, turn off Whole Mod: nothing needs to be uninstalled.</p>
+  </div>
+  <ul class="panel">
+    <li><a href="#lawka"><svg aria-hidden="true"><use href="#grot"/></svg><span>Return to Bench</span><b>On</b></a></li>
+    <li><a href="#lawka"><svg aria-hidden="true"><use href="#grot"/></svg><span>Return Hotkey</span><i>Off</i></a></li>
+    <li><a href="#dialogi"><svg aria-hidden="true"><use href="#grot"/></svg><span>Fast Dialogue</span><i>Off</i></a></li>
+    <li><a href="#mapa"><svg aria-hidden="true"><use href="#grot"/></svg><span>Finished Rooms on Map</span><i>Off</i></a></li>
+    <li><a href="#mapa"><svg aria-hidden="true"><use href="#grot"/></svg><span>Remaining Items on Map</span><i>Off</i></a></li>
+    <li><a href="#zestawy"><svg aria-hidden="true"><use href="#grot"/></svg><span>Tool Loadouts</span><b>On</b></a></li>
+    <li><a href="#poczatek"><svg aria-hidden="true"><use href="#grot"/></svg><span>Skip Opening Weakness</span><i>Off</i></a></li>
+    <li><a href="#poczatek"><svg aria-hidden="true"><use href="#grot"/></svg><span>Sprint from the Start</span><i>Off</i></a></li>
+  </ul>
+</section>
+
+<section class="para" id="lawka">
+  <img src="img/pauza-en.jpg" alt="Pause menu with four items: Continue, Return to Bench, which is selected, Options and Quit to Menu." width="1200" height="675" loading="lazy">
+  <div>
+    <h2>Return to Bench</h2>
+    <p>A second item in the pause menu, right below Continue. It takes you to your last bench as if you had quit to the menu and loaded the game: progress is saved, enemies come back and silk starts from zero. It takes about one second instead of eight.</p>
+    <p>You can also turn on a hotkey: hold <kbd>F4</kbd> for one second and you do not open the menu at all.</p>
+    <p class="drobne">It does not work where the game itself does not let you quit: during a conversation, a scene, a transition between rooms or after death.</p>
+  </div>
+</section>
+
+<section class="para odwrotnie" id="zestawy">
+  <img src="img/zestawy-en.jpg" alt="Crest screen with the numbers 1, 2 and 3 above the crest. Loadout 1 is gold because it is equipped" width="1400" height="788" loading="lazy">
+  <div>
+    <h2>Tool Loadouts</h2>
+    <p>Three loadouts for each save, each with a crest and all its tools. Sit on a bench and open the crest screen: the numbers are above the crest.</p>
+    <dl class="klawisze">
+      <div><dt><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></dt><dd>press to equip, hold to save what you are wearing</dd></div>
+      <div><dt><kbd>L3</kbd></dt><dd>on a controller: equip the next loadout</dd></div>
+      <div><dt><kbd>R3</kbd></dt><dd>on a controller: hold to save to the underlined number</dd></div>
+    </dl>
+    <p class="drobne">If you no longer have a tool, its slot stays empty.</p>
+  </div>
+</section>
+
+<section class="waska" id="dialogi">
+  <h2>Fast Dialogue</h2>
+  <p>Hold the advance button and the whole conversation runs by. Release it and it stops where you are. When a character asks a question, the mod waits: you always answer yourself.</p>
+</section>
+
+<section class="mapa" id="mapa">
+  <div class="mapa-glowa">
+    <h2>Two marks on the map</h2>
+    <p class="spoiler">Possible spoilers. Both options change how you explore, so they are separate and off until you turn them on.</p>
+  </div>
+  <img src="img/mapa.jpg" alt="Map of Far Fields. Thin diagonal threads cover the finished rooms, the last corridor on the right is still plain, and a gold diamond below it marks an item" width="1600" height="900" loading="lazy">
+  <div class="legenda">
+    <div>
+      <span class="znak nitki" aria-hidden="true"></span>
+      <h3>Finished Rooms on Map</h3>
+      <p>Silk threads cover a room once everything in it is collected and you have been through every exit. No threads can also mean the mod cannot tell for sure.</p>
+    </div>
+    <div>
+      <span class="znak romb" aria-hidden="true"></span>
+      <h3>Remaining Items on Map</h3>
+      <p>A gold diamond shows the spot where something is still lying. It gives away hiding places, but only in rooms you have visited and mapped, and it does not say what is there.</p>
+    </div>
+    <p class="drobne">Counted: items, tools, keys, mask and spool pieces, maps and fleas. Not counted: rosaries, shell shards, breakable walls, enemies, and rewards from characters, quests and shops.</p>
+  </div>
+</section>
+
+<section class="para" id="poczatek">
+  <img src="img/poczatek.jpg" alt="Hornet among mossy bones in one of the first areas of the game" width="1400" height="787" loading="lazy">
+  <div>
+    <h2>A quicker beginning</h2>
+    <h3>Skip Opening Weakness</h3>
+    <p>Skips the scenes in the first areas where Hornet can only walk slowly.</p>
+    <h3>Sprint from the Start</h3>
+    <p>Sprint works before you earn it. The save and the completion percentage still know you do not have it, so you earn it in the usual place, and nothing is left after you turn the option off.</p>
+    <p class="drobne">Both change the beginning the authors planned. On your first playthrough, leave them off.</p>
+  </div>
+</section>
+
+<section class="instalacja" id="instalacja">
+  <div>
+    <h2>Installation</h2>
+    <ol>
+      <li>Close the game and run <a href="https://github.com/PikselYT/silksong-mody/releases/latest/download/SilksongMody.exe">SilksongMody.exe</a>. It finds the game on its own.</li>
+      <li>Windows shows a blue window, because the file has no paid signature. Choose “More info”, then “Run anyway”.</li>
+      <li>Tick Quality of Life and press the button.</li>
+    </ol>
+    <p class="drobne">Do you want only this mod, or a script you can read before running? Both are on the <a href="https://github.com/PikselYT/silksong-qol/releases/latest">release page</a>.</p>
+  </div>
+  <dl>
+    <dt>Update</dt><dd>Open the same installer again. Settings and loadouts stay.</dd>
+    <dt>Remove</dt><dd>Untick the mod in the installer. Its settings and saved loadouts go with it. Game files are not replaced, so there is nothing to repair.</dd>
+    <dt>Languages</dt><dd>The mod follows the language of the game: all its languages, plus Polish with the Polish translation.</dd>
+    <dt>Tested</dt><dd>On the GOG version 1.1.33502 with Windows 11, together with the Polish translation and Stats. Not yet tested on Steam, with a real controller or in Steel Soul mode.</dd>
+  </dl>
+</section>
+</main>
+
+<footer>
+  <h2>Other mods</h2>
+  <p class="linki"><a href="https://pikselyt.github.io/silksong-stats/">Stats</a><a href="https://pikselyt.github.io/silksong-boss-rematch/">Boss Rematch</a><a href="https://pikselyt.github.io/silksong-po-polsku/">Polish Translation</a><a href="https://pikselyt.github.io/silksong-mody/">All in one installer</a></p>
+  <p>The screenshots were taken with the Polish translation on. In your game the mod uses the language of the game.</p>
+  <p class="linki"><a href="https://github.com/PikselYT/silksong-qol">Source code</a><a href="https://github.com/PikselYT/silksong-qol/issues">Report a bug</a></p>
+  <p>A fan project, not affiliated with Team Cherry. Hollow Knight: Silksong is the property of Team Cherry. The code, texts and website were made with Claude, an AI by Anthropic.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
