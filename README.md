@@ -35,7 +35,7 @@ The screenshots were taken with the Polish translation on. In your game the mod 
 
 Works on Windows, with the GOG and Steam versions of the game. Close the game first.
 
-1. Download [SilksongMody.exe](https://github.com/PikselYT/silksong-mody/releases/latest/download/SilksongMody.exe), the shared installer of all [PikselYT mods](https://pikselyt.github.io/silksong-mody/), and run it. It finds the game on its own.
+1. Download [SilksongModsHub.exe](https://github.com/PikselYT/silksong-mods-hub/releases/latest/download/SilksongModsHub.exe), the shared installer of all [PikselYT mods](https://pikselyt.github.io/silksong-mods-hub/), and run it. It finds the game on its own.
 2. Windows shows a blue window, because the file has no paid signature: *More info*, then *Run anyway*.
 3. Tick **Quality of Life** and press the button.
 

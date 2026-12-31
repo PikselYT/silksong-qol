@@ -33,7 +33,7 @@ Mod do gry Hollow Knight: Silksong. Drobne ułatwienia, każde z osobnym przeł�
 
 Działa na Windowsie, z grą w wersji GOG albo Steam. Najpierw zamknij grę.
 
-1. Pobierz [SilksongMody.exe](https://github.com/PikselYT/silksong-mody/releases/latest/download/SilksongMody.exe), wspólny instalator wszystkich [modów PikselYT](https://pikselyt.github.io/silksong-mody/pl/), i uruchom go. Sam znajdzie grę.
+1. Pobierz [SilksongModsHub.exe](https://github.com/PikselYT/silksong-mods-hub/releases/latest/download/SilksongModsHub.exe), wspólny instalator wszystkich [modów PikselYT](https://pikselyt.github.io/silksong-mods-hub/pl/), i uruchom go. Sam znajdzie grę.
 2. Windows pokaże niebieskie okno, bo plik nie ma płatnego podpisu: *Więcej informacji*, potem *Uruchom mimo to*.
 3. Zaznacz pozycję **Wygoda** i kliknij przycisk.
 

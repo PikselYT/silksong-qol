@@ -1,4 +1,4 @@
-/* Paleta i kroje te same co na stronie zbiorczej silksong-mody. */
+/* Paleta i kroje te same co na stronie zbiorczej silksong-mods-hub. */
 :root{--otchlan:#050d10;--gleb:#0a181c;--kosc:#efe8d6;--kosc2:#c3cfcb;--dzwon:#d8b25a;--romb:#ffcc59;--linia:rgba(239,232,214,.16);
   --bok:clamp(1.25rem,5vw,5rem);--tytul:"Cinzel","Trajan Pro",Georgia,serif;--tekst:"Alegreya Sans","Segoe UI",sans-serif}
 *{box-sizing:border-box}
@@ -15,14 +15,14 @@ img{display:block;width:100%;height:auto}
 kbd{font:500 1rem/1 var(--tekst);display:inline-block;min-width:1.9em;text-align:center;padding:.35em .5em;border:1px solid var(--kosc2);border-radius:5px;color:var(--kosc)}
 .drobne{color:var(--kosc2);font-size:1.08rem;line-height:1.45}
 
-.gora{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:min(92vh,56rem);padding:1.4rem var(--bok) clamp(2rem,7vh,5rem);overflow:hidden}
+.gora{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:min(86vh,53rem);padding:2rem var(--bok) clamp(2rem,7vh,5rem);overflow:hidden}
 .tlo{position:absolute;inset:0;height:100%;object-fit:cover;object-position:72% 50%;z-index:-2}
-.gora::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,13,16,.93) 0,rgba(5,13,16,.8) 32%,rgba(5,13,16,0) 62%),linear-gradient(0deg,var(--otchlan),rgba(5,13,16,0) 30%),linear-gradient(180deg,rgba(5,13,16,.75),rgba(5,13,16,0) 20%)}
-.pasek{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 2rem}
+.gora::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,13,16,.93) 0,rgba(5,13,16,.8) max(32%,24rem),rgba(5,13,16,0) max(62%,44rem)),linear-gradient(0deg,var(--otchlan),rgba(5,13,16,0) 30%)}
+.pasek{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem 1.4rem;padding:.9rem var(--bok)}
 .pasek a{color:var(--kosc);text-decoration:none;padding:.3rem 0;border-bottom:1px solid transparent}
 .pasek a:hover,.jezyki a[aria-current]{border-color:var(--dzwon)}
 .jezyki{display:flex;gap:1.4rem}
-.tytul{margin-block:auto;max-width:31rem;padding-top:3rem}
+.tytul{margin-block:auto;max-width:31rem}
 .lead{margin:1.2rem 0 2rem;font-size:1.45rem;line-height:1.35}
 .akcja{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.8rem}
 .btn{display:inline-block;background:var(--kosc);color:var(--otchlan);font-weight:700;font-size:1.35rem;text-decoration:none;padding:1rem 2.2rem;border-radius:2px}
@@ -83,8 +83,8 @@ footer .linki{display:flex;flex-wrap:wrap;gap:.4rem 1.8rem;max-width:none}
   .panel svg{display:none}
   .gora{min-height:0;padding-bottom:2rem}
   .tlo{height:27rem;object-position:69% 50%}
-  .gora::after{background:linear-gradient(180deg,rgba(5,13,16,.75),rgba(5,13,16,0) 7rem,rgba(5,13,16,0) 14rem,var(--otchlan) 26.5rem)}
-  .tytul{padding-top:18.5rem;margin-block:0}
+  .gora::after{background:linear-gradient(180deg,rgba(5,13,16,0) 14rem,var(--otchlan) 26.5rem)}
+  .tytul{padding-top:20rem;margin-block:0}
 }
 @media (max-width:480px){.panel a{font-size:1.08rem;gap:1rem}.panel b,.panel i{font-size:1rem}.btn{padding-inline:1.6rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
