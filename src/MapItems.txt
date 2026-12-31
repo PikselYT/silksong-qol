@@ -1,0 +1,196 @@
+abandoned_town		/Collectable Item Pickup		0.968	0.103
+abyss_04	R:Ancient Egg Abyss Middle	/Collectable Item Pickup		0.854	0.621
+abyss_08		/Collectable Item Pickup		0.961	0.854
+abyss_12	B:HasAbyssMap		1	0.421	0.670
+ant_03	B:SavedFlea_Ant_03		1	0.866	0.900
+ant_08		/Collectable Item Pickup		0.527	0.277
+ant_20		/Collectable Item Pickup		0.664	0.288
+ant_21	T:Curve Claws	/Collectable Item Pickup		0.325	0.864
+ant_merchant	T:Fractured Mask	/Collectable Item Pickup		0.137	0.507
+aqueduct_04	B:HasSlabKeyC	Aueduct_04/Collectable Item Pickup Slab Key		0.040	0.645
+aqueduct_05		/Collectable Item Pickup - Tool Metal		0.985	0.177
+aqueduct_05_festival		/Collectable Item Pickup Reward 3		0.461	0.153
+aqueduct_06	T:Maggot Charm	/Collectable Item Pickup		0.841	0.070
+aqueduct_07	B:HasAqueductMap		1	0.705	0.725
+arborium_05		/Collectable Item Pickup		0.030	0.252
+arborium_07		/Collectable Item Pickup Materium		0.574	0.505
+arborium_07	T:Lightning Rod	/Collectable Item Pickup Battle		0.857	0.477
+arborium_09		/Silk Spool		0.288	0.296
+arborium_10		/Collectable Item Pickup		0.456	0.204
+aspid_01	R:Seal Chit Aspid_01	/Collectable Item Pickup (2)		0.791	0.239
+bay_02		/Collectable Item Pickup Egg		0.048	0.735
+bay_02		/Collectable Item Pickup Egg (1)		0.328	0.343
+bay_02		/Collectable Item Pickup Egg (2)		0.388	0.712
+bay_02		/Collectable Item Pickup Egg (3)		0.524	0.934
+bay_02		/Collectable Item Pickup Egg (4)		0.229	0.050
+bay_02		/Collectable Item Pickup Egg (5)		0.510	0.937
+bay_06		/Collectable Item Pickup		0.451	0.869
+bay_cave_07	R:Psalm Cylinder Bay Kelp Caves;B:collectedBayKelpPsalmCylinder	/Collectable Item Pickup Snag		0.329	1.000
+bay_cave_08	B:HasBayKelpForestMap		1	0.256	0.450
+bay_cave_10	T:Deep Pearl	/Pickup Return		0.440	0.095
+bay_fort_07		Bay_Fort_Sub/BayFortMemoryLocket		0.011	0.147
+bay_fort_07	R:Bone Record Bay Fort	/Collectable Item Pickup		0.174	0.789
+bay_fort_11	B:HasBayFortMap		1	0.108	0.493
+bay_fort_11	T:Dustpilo	/Collectable Item Pickup		0.963	0.584
+bay_fort_sub		Bay_Fort_Sub/BayFortMemoryLocket		0.312	0.360
+bay_island_clam		/Collectable Item Pickup		0.717	0.027
+bay_island_lab		/Collectable Item Pickup		0.614	0.220
+bay_island_lab	B:HasBlueIslandMap		1	0.558	0.587
+bay_island_twins		/Collectable Item Pickup		0.322	0.343
+bay_mansion_basement	R:Seal Chit Bay Mansion Basement	/Collectable Item Pickup		0.945	0.328
+bay_ship_01	B:HasBayGalleonMap;B:destroyedBayGalleonEngine		1	0.665	0.863
+bay_ship_06	B:HasBayGalleonMap		1	0.778	0.863
+bay_ship_08	B:HasBayGalleonMap;B:destroyedBayGalleonEngine		1	1.000	1.000
+bellshrine_coral		/Collectable Item Pickup		0.658	0.412
+belltown		/Collectable Item Pickup		0.543	0.883
+belltown_04	B:SavedFlea_Belltown_04		1	0.128	0.925
+belltown_08	T:Wisp Lantern	/Lantern Item		0.474	0.240
+belltown_room_shellwood	T:Harpoon	/Collectable Item Pickup		0.673	0.273
+bellway_city		/Collectable Item Pickup		0.604	0.675
+bellway_peak_02	T:Revenge Crystal	/Collectable Item Pickup		0.932	0.257
+bone_06	B:SavedFlea_Bone_06		1	0.904	0.488
+bone_07		/Collectable Item Pickup - Tool Metal		0.429	0.068
+bone_10	Q:Rock Rollers	/Collectable Item Pickup Locket		0.163	0.236
+bone_11b		/Silk Spool		0.604	0.400
+bone_12	T:Straight Pin	/Collectable Item Pickup Pin		0.709	0.647
+bone_15		/Collectable Item Pickup		0.730	0.469
+bone_17	T:Bone Necklace	/Collectable Item Pickup		0.363	0.260
+bone_18		/Collectable Item Pickup		0.779	0.621
+bone_east_05	B:SavedFlea_Bone_East_05		1	0.165	0.821
+bone_east_07	T:Weighted Anklet;B:mortKeptWeightedAnklet	/Collectable Item Pickup		0.338	0.586
+bone_east_08_boss_beastfly		/Collectable Item Pickup		0.543	0.126
+bone_east_10_church	B:SavedFlea_Bone_East_10_Church		1	0.907	0.793
+bone_east_13		/Silk Spool		0.326	0.760
+bone_east_14	R:Bone Record Bone_East_14	/Collectable Item Pickup (1)		0.301	0.508
+bone_east_17b	B:SavedFlea_Bone_East_17b		1	0.749	0.472
+bone_east_18b	Q:Ant Trapper	/Collectable Item Pickup		0.329	0.179
+bone_east_20		/Heart Piece		0.634	0.370
+bone_east_22	T:Curve Claws Upgraded	/Collectable Item Pickup		0.780	0.137
+bone_east_25		/Collectable Item Pickup		0.968	0.233
+bone_east_lavachallenge		/Heart Piece (1)		0.810	0.962
+bone_east_weavehome	R:Weaver Record Sprint_Challenge	/Collectable Item Pickup		0.250	0.527
+bone_east_weavehome	T:Sprintmaster	/Collectable Item Pickup		0.606	0.754
+bonetown	R:Weaver Totem Bonetown_upper_room	/Collectable Item Pickup		0.421	0.694
+clover_01		/Collectable Item Pickup		0.678	0.327
+clover_20	B:HasCloverMap	/Collectable Item Pickup		0.891	0.351
+cog_07		/Collectable Item Pickup		0.000	0.000
+cog_07		/Silk Spool		0.929	0.187
+cog_bench	B:HasCogMap		1	0.584	0.725
+coral_02		/Collectable Item Pickup (1)		0.826	0.545
+coral_19b		/Heart Piece		0.635	0.932
+coral_23		/Collectable Item Pickup		0.287	0.494
+coral_24	B:SavedFlea_Coral_24		1	0.199	0.838
+coral_29	T:Zap Imbuement	/Collectable Item Pickup		0.579	0.298
+coral_32		/Collectable Item Pickup - Tool Metal		0.440	0.083
+coral_33	T:Magnetite Dice;B:blackThreadWorld	/Collectable Item Pickup		0.348	0.815
+coral_35	B:SavedFlea_Coral_35		1	0.224	0.935
+coral_41		/Collectable Item Pickup		0.046	0.535
+coral_tower_01		/Collectable Item Pickup Heart		0.592	0.375
+coral_tower_01	T:Conch Drill	/Collectable Item Pickup Fling		0.586	0.339
+coral_tower_01	T:Conch Drill	/Collectable Item Pickup Stand		0.586	0.339
+crawl_01	T:Shell Satchel;T:Dead Mans Purse			0.363	0.655
+crawl_02		/Heart Piece		0.740	0.032
+crawl_06	B:SavedFlea_Crawl_06		1	0.909	0.803
+crawl_09		/Collectable Item Pickup		0.870	0.057
+dock_02b	T:Flintstone	/Collectable Item Pickup		0.283	0.863
+dock_03		/Collectable Item Pickup		0.046	0.682
+dock_03b	T:Bell Bind	/Collectable Item Pickup		0.917	0.896
+dock_03c		/Silk Spool		0.804	0.700
+dock_03d	B:SavedFlea_Dock_03d		1	0.923	0.873
+dock_08		/Heart Piece		0.456	0.629
+dock_13		/Collectable Item Pickup		0.437	0.043
+dock_16	B:SavedFlea_Dock_16		1	0.689	0.551
+dust_06	B:CollectedDustCageKey	/Collectable Item SimpleKey		0.200	0.945
+dust_09	B:SavedFlea_Dust_09		1	0.029	0.673
+dust_12	B:SavedFlea_Dust_12		1	0.593	0.225
+dust_barb	T:Barbed Wire	/Collectable Item Pickup		0.644	0.134
+dust_chef	B:gotPickledRoachEgg	/Return Pickup		0.697	0.465
+dust_shack		/Collectable Item Extractor Pins		0.661	0.210
+dust_shack	T:Tack	/Collectable Item Dustpilo		0.413	0.177
+greymoor_02		/Silk Spool		0.338	0.925
+greymoor_06	B:SavedFlea_Greymoor_06		1	0.637	0.672
+greymoor_15b	B:SavedFlea_Greymoor_15b		1	0.814	0.379
+greymoor_15b	T:Tri Pin	/Collectable Item Pickup (1)		0.838	0.712
+greymoor_16		/Collectable Item Pickup		0.765	0.858
+greymoor_21	R:Bone Record Greymoor_flooded_corridor	/Collectable Item Pickup		0.903	0.332
+halfway_01		/Collectable Item Pickup		0.148	0.406
+hang_03_top		/Silk Spool		0.493	0.945
+hang_06_bank	T:Rosary Cannon	/Rosary Cannon Pickup		0.317	0.268
+hang_10	R:Psalm Cylinder Hang	/Collectable Item Pickup		0.790	0.317
+hang_12	R:Weaver Record Conductor	/Collectable Item Pickup		0.237	0.258
+hang_17b	T:Reserve Bind	/Collectable Item Pickup		0.780	0.214
+library_01	B:SavedFlea_Library_01		1	0.807	0.804
+library_03		/Collectable Item Pickup		0.070	0.648
+library_05		/Heart Piece		0.343	0.901
+library_08		/Collectable Item Pickup		0.916	0.838
+library_08	R:Psalm Cylinder Librarian	/Collectable Item Pickup Librarian		0.815	0.755
+library_09	B:SavedFlea_Library_09		1	0.792	0.942
+library_09	R:Psalm Cylinder Library Roof	/Collectable Item Pickup		0.159	0.115
+library_10	R:Librarian Melody Cylinder	/Collectable Item Pickup - Melody		0.095	0.130
+library_11b		/Silk Spool		0.201	0.050
+library_13	T:Dazzle Bind	/Collectable Item Pickup		0.594	0.240
+library_13	T:Dazzle Bind	/Re-Entry Pickup		0.594	0.240
+library_13	T:Dazzle Bind Upgraded	/Collectable Item Pickup		0.595	0.236
+library_13	T:Dazzle Bind Upgraded	/Re-Entry Pickup Upgrade		0.595	0.236
+library_16		/Collectable Item Pickup		0.737	0.185
+peak_01		/Silk Spool		0.844	0.642
+peak_04c		/Heart Piece		0.644	0.571
+peak_05c	B:SavedFlea_Peak_05c		1	0.920	0.928
+peak_06		/Heart Piece		0.551	0.971
+room_crowcourt_02		/Collectable Item Pickup Crawbell		0.277	0.482
+room_crowcourt_02	B:PickedUpCrowMemento	/Collectable Item Pickup		0.497	0.221
+shadow_10	B:SavedFlea_Shadow_10		1	0.379	0.603
+shadow_11	T:Quick Sling	/Collectable Item Pickup (1)		0.262	0.752
+shadow_13		/Heart Piece		0.967	0.859
+shadow_20		/Collectable Item Pickup		0.077	0.368
+shadow_20		/Collectable Item Pickup (1)		0.470	0.752
+shadow_27		/Sack Corpse Pickup		0.952	0.472
+shadow_28	B:SavedFlea_Shadow_28		1	0.237	0.319
+shadow_bilehaven_room		/Collectable Item Pickup (1)		0.653	0.325
+shadow_weavehome		/Collectable Item Pickup		0.433	0.803
+shellwood_03	B:SavedFlea_Shellwood_03		1	0.605	0.363
+shellwood_11b		/Collectable Item Pickup		0.183	0.876
+shellwood_14		/Heart Piece		0.947	0.668
+shellwood_25	R:Weaver Totem Witch	/Collectable Item Pickup		0.971	0.660
+slab_06	B:SavedFlea_Slab_06		1	0.837	0.803
+slab_12	R:Weaver Totem Slab_Bottom	/Collectable Item Pickup		0.895	0.688
+slab_14	B:HasSlabKeyA	/Collectable Item Pickup (1)		0.129	0.238
+slab_16	B:HasSlabKeyB	/Collectable Item Pickup		0.255	0.296
+slab_16	B:HasSlabKeyB	/Collectable Item Pickup Return		0.255	0.227
+slab_16b	B:HasSlabKeyC	/Collectable Item Pickup		0.750	0.475
+slab_16b	B:broodMotherEyeCollected			0.770	0.147
+slab_17		/Heart Piece		0.237	0.905
+slab_20	B:HasSlabMap		1	0.921	0.588
+slab_cell	B:SavedFlea_Slab_Cell		1	0.535	0.450
+slab_cell_quiet		/Collectable Item Pickup		0.800	0.507
+song_09		/Heart Piece		0.832	0.516
+song_11	B:SavedFlea_Song_11		1	0.838	0.873
+song_14	B:SavedFlea_Song_14		1	0.856	0.476
+song_19_entrance		/Silk Spool		0.281	0.871
+song_26		/Collectable Item Pickup		0.443	0.190
+song_enclave	B:collectedWardKey;B:blackThreadWorld	/Collectable Item Pickup		0.851	0.191
+tube_hub	B:HasCradleMap	/Collectable Item Pickup		0.200	0.203
+under_08		/Collectable Item Pickup		0.453	0.284
+under_08	R:Psalm Cylinder Ward	/Collectable Item Pickup (1)		0.499	0.819
+under_10		/Silk Spool		0.277	0.470
+under_14	T:Screw Attack	/Collectable Item Pickup		0.627	0.268
+under_16	B:HasCitadelUnderstoreMap		1	0.814	0.588
+under_16	R:Bone Record Understore_Map_Room	/Collectable Item Pickup		0.893	0.257
+under_17		/Collectable Item Pickup		0.460	0.487
+under_19b		/Collectable Item Pickup - Tool Metal		0.057	0.395
+under_21	B:SavedFlea_Under_21		1	0.107	0.604
+under_23	B:SavedFlea_Under_23		1	0.114	0.669
+ward_01		/Silk Spool		0.383	0.067
+ward_02b	R:Seal Chit Ward Corpse	/Collectable Item Pickup		0.338	0.126
+ward_03	T:Quickbind	/Collectable Item Pickup		0.402	0.631
+ward_05	R:Seal Chit Silk Siphon	/Collectable Item Pickup		0.950	0.183
+ward_07		/Collectable Item Pickup		0.120	0.355
+weave_03	T:White Ring	/Collectable Item Pickup		0.051	0.684
+weave_05b		/Heart Piece		0.720	0.667
+weave_08	R:Weaver Record Weave_08	/Collectable Item Pickup		0.542	0.807
+weave_11		/Silk Spool		0.102	0.472
+weave_12	B:HasWeavehomeMap		1	0.255	0.444
+weave_14	T:Silk Snare	/Collectable Item Pickup (1)		0.875	0.353
+wisp_05		/Collectable Item Pickup - Tool Metal		0.800	0.899
+wisp_07		/Heart Piece		0.867	0.638
+wisp_08	R:Bone Record Wisp Top	/Collectable Item Pickup		0.340	0.917

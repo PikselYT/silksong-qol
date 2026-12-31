@@ -1,0 +1,662 @@
+abandoned_town	cradle_destroyed_challenge_01;cradle_destroyed_challenge_bench
+abyss_01	abyss_02b;abyss_04;abyss_06;abyss_07
+abyss_02	abyss_02b;abyss_03
+abyss_02b	abyss_01;abyss_02;abyss_11
+abyss_03	abyss_02;abyss_13;room_diving_bell_abyss;room_diving_bell_abyss_fixed
+abyss_04	abyss_01
+abyss_05	abyss_08;abyss_12
+abyss_06	abyss_01
+abyss_07	abyss_01;abyss_12
+abyss_08	abyss_05
+abyss_09	abyss_13;dock_06_church
+abyss_11	abyss_02b;abyss_13
+abyss_12	abyss_05;abyss_07
+abyss_13	abyss_03;abyss_09;abyss_11
+abyss_cocoon	
+ant_02	ant_03;bone_08
+ant_03	ant_02;ant_04_left
+ant_04	ant_04_mid;ant_14
+ant_04_left	ant_03;ant_04_mid
+ant_04_mid	ant_04;ant_04_left
+ant_05b	ant_14;bone_east_04;bone_east_04b
+ant_05c	ant_09;ant_14
+ant_08	halfway_01
+ant_09	ant_05c;bone_east_11
+ant_14	ant_04;ant_05b;ant_05c;ant_17;ant_20;ant_21;ant_merchant
+ant_17	ant_14
+ant_19	ant_20
+ant_20	ant_14;ant_19
+ant_21	ant_14
+ant_merchant	ant_14
+ant_queen	bone_east_25
+aqueduct_01	aqueduct_02;arborium_11
+aqueduct_02	aqueduct_01;aqueduct_03;aqueduct_04;aqueduct_07;aqueduct_08;bellway_aqueduct
+aqueduct_03	aqueduct_02;aqueduct_05;aqueduct_06
+aqueduct_04	aqueduct_02;room_huntress;shadow_01
+aqueduct_05	aqueduct_03;bay_05
+aqueduct_05_caravan	room_caravan_spa
+aqueduct_05_festival	
+aqueduct_05_pre	
+aqueduct_06	aqueduct_03;aqueduct_08;bellway_aqueduct
+aqueduct_07	aqueduct_02
+aqueduct_08	aqueduct_02;aqueduct_06
+arborium_01	arborium_02;arborium_04;arborium_06;arborium_07;arborium_08;arborium_09;arborium_tube;song_25
+arborium_02	arborium_01;arborium_03
+arborium_03	arborium_02;arborium_04;arborium_05;arborium_06;arborium_10;arborium_11
+arborium_04	arborium_01;arborium_03
+arborium_05	arborium_03;arborium_06
+arborium_06	arborium_01;arborium_03;arborium_05
+arborium_07	arborium_01;arborium_08
+arborium_08	arborium_01;arborium_07
+arborium_09	arborium_01
+arborium_10	arborium_03
+arborium_11	aqueduct_01;arborium_03
+arborium_tube	arborium_01
+aspid_01	bone_11;bonetown;coral_19;crawl_01;crawl_04;mosstown_02;shellwood_08c
+bay_01	bay_02;bay_03;bay_house;bay_shop;bay_submersible
+bay_01_boss	
+bay_02	bay_01;bay_05;bay_06
+bay_03	bay_01;bay_04
+bay_04	bay_03;shadow_23
+bay_05	aqueduct_05;bay_02
+bay_06	bay_02
+bay_armada	bay_ship_01;bay_submersible
+bay_cave_01	bay_cave_09;bay_submersible
+bay_cave_02	bay_cave_05;bay_cave_11
+bay_cave_03	bay_cave_06;bay_cave_08
+bay_cave_04	bay_cave_05;bay_cave_12;bay_cave_sub
+bay_cave_05	bay_cave_02;bay_cave_04;bay_cave_06
+bay_cave_06	bay_cave_03;bay_cave_05;bay_cave_09;bay_cave_sub
+bay_cave_07	bay_cave_12
+bay_cave_08	bay_cave_03
+bay_cave_09	bay_cave_01;bay_cave_06
+bay_cave_10	bay_cave_12
+bay_cave_11	bay_cave_02
+bay_cave_12	bay_cave_04;bay_cave_07;bay_cave_10
+bay_cave_sub	bay_cave_04;bay_cave_06
+bay_fort_01	bay_fort_02;bay_fort_06;bay_fort_10;bay_submersible
+bay_fort_01b	bay_fort_01;bay_fort_02
+bay_fort_02	bay_fort_01;bay_fort_03;bay_fort_06
+bay_fort_03	bay_fort_02;bay_fort_04;bay_fort_07;bay_fort_09;bay_fort_11
+bay_fort_04	bay_fort_03;bay_fort_11
+bay_fort_05	bay_fort_06;bay_fort_10
+bay_fort_06	bay_fort_01;bay_fort_02;bay_fort_05;bay_fort_12
+bay_fort_07	bay_fort_03;bay_fort_10;bay_fort_sub
+bay_fort_08	bay_fort_12;bay_fort_13;bay_fort_15
+bay_fort_08b	bay_fort_01
+bay_fort_09	bay_fort_03;bay_fort_10
+bay_fort_10	bay_fort_05;bay_fort_07;bay_fort_09;bay_fort_13;bay_fort_14
+bay_fort_11	bay_fort_03;bay_fort_04
+bay_fort_12	bay_fort_06;bay_fort_08
+bay_fort_13	bay_fort_08;bay_fort_10
+bay_fort_14	bay_fort_10
+bay_fort_15	bay_fort_08
+bay_fort_sub	bay_fort_07
+bay_house	bay_01
+bay_island	bay_island_basement;bay_island_lab;bay_submersible
+bay_island_basement	bay_island;bay_island_basement_03
+bay_island_basement_03	bay_island_basement;bay_submersible
+bay_island_basement_boss	
+bay_island_clam	bay_submersible
+bay_island_lab	bay_island
+bay_island_pillars	bay_submersible
+bay_island_tavern	bay_island_tavern_interior;bay_submersible
+bay_island_tavern_interior	bay_island_tavern
+bay_island_test	bay_submersible
+bay_island_twins	bay_submersible
+bay_mansion	bay_mansion_interior;bay_mansion_interior_top;bay_submersible
+bay_mansion_basement	bay_mansion_interior
+bay_mansion_interior	bay_mansion;bay_mansion_basement;bay_mansion_interior_top
+bay_mansion_interior_top	bay_mansion;bay_mansion_interior
+bay_open_sea	
+bay_pirate_intro	
+bay_raft	bay_submersible
+bay_ship_01	bay_armada;bay_ship_02;bay_ship_05
+bay_ship_02	bay_ship_01;bay_ship_03;bay_ship_04;bay_ship_06;bay_ship_07;bay_ship_08
+bay_ship_03	bay_ship_02
+bay_ship_04	bay_ship_02;bay_ship_05
+bay_ship_05	bay_ship_01;bay_ship_04;bay_ship_06;bay_ship_09
+bay_ship_06	bay_ship_02;bay_ship_05
+bay_ship_07	bay_ship_02;bay_ship_08
+bay_ship_08	bay_ship_02;bay_ship_07
+bay_ship_09	bay_ship_05
+bay_ship_escape	bay_ship_01
+bay_shop	bay_01
+bay_submersible	
+bay_treasure_island	bay_submersible
+bellshrine	bone_03;bone_05
+bellshrine_02	greymoor_01;greymoor_02
+bellshrine_03	shellwood_08;shellwood_19
+bellshrine_05	bone_east_02;bone_east_12
+bellshrine_coral	coral_38
+bellshrine_enclave	song_enclave
+bellshrine_lore_additive	
+belltown	belltown_06;belltown_07;belltown_basement;belltown_room_pinsmith;belltown_room_relic;belltown_room_spare
+belltown_04	belltown_shrine;shellwood_13;shellwood_15
+belltown_06	belltown;belltown_shrine;greymoor_08
+belltown_07	belltown;shellwood_01
+belltown_08	wisp_02
+belltown_basement	belltown;belltown_basement_03
+belltown_basement_03	belltown_basement;bone_08
+belltown_cutscene	
+belltown_room_doctor	wisp_03
+belltown_room_pinsmith	belltown
+belltown_room_relic	belltown
+belltown_room_shellwood	shellwood_01
+belltown_room_spare	belltown
+belltown_shrine	belltown_04;belltown_06
+bellway_01	bonetown
+bellway_01_boss	
+bellway_02	bone_east_01;dock_16
+bellway_02_boss	
+bellway_03	bone_east_07;bone_east_09b
+bellway_03_boss	
+bellway_04	greymoor_05;greymoor_16
+bellway_04_boss	
+bellway_08	coral_03;coral_35
+bellway_aqueduct	aqueduct_02;aqueduct_06
+bellway_centipede_additive	
+bellway_centipede_arena	
+bellway_city	library_11;song_20
+bellway_peak	bellway_peak_02;peak_04;peak_04c;peak_05
+bellway_peak_02	bellway_peak
+bellway_shadow	shadow_04
+bone_01	bone_01c;bone_04;bonetown
+bone_01b	bone_11b;bonetown
+bone_01c	bone_01;bone_02
+bone_02	bone_01c;bone_03;bone_10;bone_16
+bone_03	bellshrine;bone_02;bone_04;bone_06;bone_10;bone_14;bone_17
+bone_04	bone_01;bone_03;bone_05;bone_11
+bone_05	bellshrine;bone_04;mosstown_01
+bone_05_bellway	
+bone_05_boss	
+bone_05b	mosstown_01;mosstown_02
+bone_06	bone_03;bone_18;mosstown_03
+bone_07	bone_08;bone_14;bone_19
+bone_08	ant_02;belltown_basement_03;bone_07;bone_09;bone_12
+bone_09	bone_08;bone_16;dock_08
+bone_10	bone_02;bone_03;bone_15;room_caravan_spa
+bone_11	aspid_01;bone_04;bone_11b;mosstown_01
+bone_11b	bone_01b;bone_11
+bone_12	bone_08
+bone_14	bone_03;bone_07
+bone_15	bone_10;bone_16
+bone_16	bone_02;bone_09;bone_15
+bone_17	bone_03
+bone_18	bone_06
+bone_19	bone_07
+bone_east_01	bellway_02;bone_east_03;bone_east_12;dock_01;dock_05
+bone_east_02	bellshrine_05;bone_east_02b;bone_east_15
+bone_east_02b	bone_east_02;bone_east_07;bone_east_16
+bone_east_03	bone_east_01;bone_east_04
+bone_east_04	ant_05b;bone_east_03;bone_east_04b;bone_east_04c;bone_east_15
+bone_east_04b	ant_05b;bone_east_04;bone_east_05
+bone_east_04c	bone_east_04
+bone_east_05	bone_east_04b;dock_01
+bone_east_07	bellway_03;bone_east_02b;bone_east_08;bone_east_10;bone_east_11;bone_east_17;bone_east_21;bone_east_22;dock_03b
+bone_east_08	bone_east_07;bone_east_09
+bone_east_08_boss_beastfly	
+bone_east_08_boss_golem	
+bone_east_08_boss_golem_rest	
+bone_east_09	bone_east_08;bone_east_09b;bone_east_14;bone_east_20;bone_east_umbrella
+bone_east_09b	bellway_03;bone_east_09;bone_east_10_church
+bone_east_10	bone_east_07;bone_east_10_church;bone_east_10_room;bone_east_11;bone_east_18c
+bone_east_10_church	bone_east_09b;bone_east_10
+bone_east_10_room	bone_east_10
+bone_east_11	ant_09;bone_east_07;bone_east_10;bone_east_24;greymoor_01
+bone_east_12	bellshrine_05;bone_east_01;room_forge
+bone_east_13	dock_04
+bone_east_14	bone_east_09;bone_east_14b
+bone_east_14b	bone_east_14;bone_east_lavachallenge;bone_east_weavehome
+bone_east_15	bone_east_02;bone_east_04;bone_east_17
+bone_east_16	bone_east_02b;bone_east_17b
+bone_east_17	bone_east_07;bone_east_15;bone_east_17b
+bone_east_17b	bone_east_16;bone_east_17
+bone_east_18	bone_east_18b;bone_east_18c;bone_east_24
+bone_east_18b	bone_east_18;bone_east_26;sprintmaster_cave
+bone_east_18c	bone_east_10;bone_east_18
+bone_east_20	bone_east_09
+bone_east_21	bone_east_07
+bone_east_22	bone_east_07
+bone_east_24	bone_east_11;bone_east_18;bone_east_27
+bone_east_25	ant_queen;bone_east_27
+bone_east_26	bone_east_18b;bone_east_27
+bone_east_27	bone_east_24;bone_east_25;bone_east_26
+bone_east_lavachallenge	bone_east_14b
+bone_east_umbrella	bone_east_09
+bone_east_weavehome	bone_east_14b
+bone_steel_servant	bonegrave
+bonegrave	bone_steel_servant;bonetown;chapel_wanderer;crawl_07
+bonetown	aspid_01;bellway_01;bone_01;bone_01b;bonegrave;tut_01;tut_03
+bonetown_boss	
+chapel_wanderer	bonegrave
+cinematic_ending_a	
+cinematic_ending_b	
+cinematic_ending_c	
+cinematic_ending_d	
+cinematic_ending_e	
+cinematic_mrmushroom	
+cinematic_stag_travel	
+cinematic_submarine_travel	
+city_lace_cutscene	
+clover_01	clover_20;greymoor_15b
+clover_01b	clover_02c
+clover_02c	clover_01b;clover_03;clover_05c
+clover_03	clover_02c;clover_04b;clover_18
+clover_04b	clover_03;clover_05c;clover_11
+clover_05c	clover_02c;clover_04b;clover_16;clover_19;clover_21
+clover_06	clover_16;clover_19
+clover_10	clover_04b
+clover_10_web	clover_04b
+clover_11	clover_04b
+clover_16	clover_05c;clover_06
+clover_18	clover_03
+clover_19	clover_05c;clover_06
+clover_20	clover_01
+clover_21	clover_05c
+cog_04	cog_05;cog_06;cog_07;cog_bench;cog_dancers;cog_pass
+cog_05	cog_04;cog_10;song_09
+cog_06	cog_04;song_20b
+cog_07	cog_04
+cog_08	cog_09;cog_dancers
+cog_09	cog_08
+cog_09_destroyed	cog_10_destroyed;song_tower_destroyed
+cog_10	cog_05
+cog_10_destroyed	cog_09_destroyed;song_25
+cog_bench	cog_04
+cog_dancers	cog_04;cog_08;cog_pass;hang_07;song_25
+cog_dancers_boss	
+cog_pass	cog_04;cog_dancers
+coral_02	coral_03;coral_19
+coral_03	bellway_08;coral_02;coral_11;coral_12;coral_19;coral_32
+coral_10	coral_judge_arena;song_19_entrance
+coral_11	coral_03;coral_11b
+coral_11b	coral_11;coral_34
+coral_12	coral_03;coral_37
+coral_19	aspid_01;coral_02;coral_03;coral_19b;shellwood_08
+coral_19b	coral_19
+coral_23	coral_25;coral_35b;coral_39
+coral_24	coral_26;coral_35b
+coral_25	coral_23;coral_34
+coral_26	coral_24;coral_38;coral_44
+coral_27	coral_28;coral_35b
+coral_28	coral_27;coral_tower_01
+coral_29	coral_35b
+coral_32	coral_03;coral_38;coral_judge_arena
+coral_33	coral_43
+coral_34	coral_11b;coral_25;room_pinstress
+coral_35	bellway_08;coral_35b;coral_36;coral_42;coral_43
+coral_35b	coral_23;coral_24;coral_27;coral_29;coral_35;coral_40;coral_41;coral_44
+coral_36	coral_35
+coral_37	coral_12
+coral_38	bellshrine_coral;coral_26;coral_32
+coral_39	coral_23
+coral_40	coral_35b
+coral_41	coral_35b
+coral_42	coral_35
+coral_43	coral_33;coral_35
+coral_44	coral_26;coral_35b
+coral_judge_arena	coral_10;coral_32;room_caravan_spa
+coral_tower_01	coral_28
+cradle_01	cradle_02;tube_hub
+cradle_01_destroyed	cradle_03_destroyed;song_tower_destroyed
+cradle_02	cradle_01;cradle_02b;cradle_03
+cradle_02b	cradle_02
+cradle_03	cradle_02;tube_hub
+cradle_03_destroyed	cradle_01_destroyed;cradle_destroyed_challenge_02
+cradle_destroyed_challenge_01	abandoned_town;cradle_destroyed_challenge_bench
+cradle_destroyed_challenge_02	cradle_03_destroyed;cradle_destroyed_challenge_bench
+cradle_destroyed_challenge_bench	abandoned_town;cradle_destroyed_challenge_01;cradle_destroyed_challenge_02
+crawl_01	aspid_01;crawl_02
+crawl_02	crawl_01;crawl_03;crawl_03b;crawl_04;crawl_06
+crawl_03	crawl_02;crawl_03b;crawl_05;crawl_08
+crawl_03b	crawl_02;crawl_03;crawl_07
+crawl_04	aspid_01;crawl_02
+crawl_05	crawl_03
+crawl_06	crawl_02
+crawl_07	bonegrave;crawl_03b;crawl_09
+crawl_08	crawl_03
+crawl_09	crawl_07;crawl_10
+crawl_10	crawl_09
+demoend	
+demostart	
+dock_01	bone_east_01;bone_east_05;dock_08
+dock_02	dock_02b;dock_09;room_forge
+dock_02b	dock_02;dock_03;dock_03c
+dock_03	dock_02b;dock_03b;dock_03c
+dock_03b	bone_east_07;dock_03
+dock_03c	dock_02b;dock_03;dock_03d
+dock_03d	dock_03c
+dock_04	bone_east_13;dock_06_church;dock_10;room_forge
+dock_05	bone_east_01
+dock_06_church	abyss_09;dock_04
+dock_08	bone_09;dock_01
+dock_09	dock_02;dock_15
+dock_10	dock_04;dock_15
+dock_11	dock_12;dock_15
+dock_12	dock_11;room_diving_bell
+dock_13	dock_15
+dock_14	dock_15
+dock_15	dock_09;dock_10;dock_11;dock_13;dock_14
+dock_16	bellway_02
+dust_01	dust_02;greymoor_03
+dust_02	dust_01;dust_03;dust_04;dust_05;dust_10
+dust_03	dust_02;dust_barb;dust_chef
+dust_04	dust_02;dust_chef;dust_shack
+dust_05	dust_02;dust_06
+dust_06	dust_05;dust_11;dust_12;shadow_05
+dust_09	organ_01
+dust_10	dust_02
+dust_11	dust_06;greymoor_17
+dust_12	dust_06
+dust_barb	dust_03
+dust_chef	dust_03;dust_04
+dust_maze_01	
+dust_maze_02	
+dust_maze_03	
+dust_maze_04	
+dust_maze_05	
+dust_maze_06	
+dust_maze_07	
+dust_maze_08	
+dust_maze_08_completed	dust_05;dust_09
+dust_maze_09_entrance	
+dust_maze_crossing	
+dust_maze_last_hall	
+dust_shack	dust_04
+end_credits	
+end_credits_scroll	
+end_game_completion	
+greymoor_01	bellshrine_02;bone_east_11;greymoor_02;greymoor_12;greymoor_13
+greymoor_02	bellshrine_02;greymoor_01;greymoor_15;greymoor_17
+greymoor_03	dust_01;greymoor_04;greymoor_12;greymoor_13;greymoor_24;halfway_01
+greymoor_04	greymoor_03;greymoor_05;greymoor_10;greymoor_11
+greymoor_05	bellway_04;greymoor_04;greymoor_06
+greymoor_05_boss	
+greymoor_06	greymoor_05;greymoor_07;greymoor_10;greymoor_11;wisp_03;wisp_04
+greymoor_07	greymoor_06;greymoor_08;greymoor_20b
+greymoor_08	belltown_06;greymoor_07;greymoor_16
+greymoor_08_boss	
+greymoor_08_caravan	room_caravan_interior;room_caravan_spa
+greymoor_08_mapper	
+greymoor_10	greymoor_04;greymoor_06
+greymoor_11	greymoor_04;greymoor_06
+greymoor_12	greymoor_01;greymoor_03
+greymoor_13	greymoor_01;greymoor_03;greymoor_21
+greymoor_15	greymoor_02;greymoor_15b
+greymoor_15b	clover_01;greymoor_15;greymoor_22;room_crowcourt
+greymoor_16	bellway_04;greymoor_08
+greymoor_17	dust_11;greymoor_02
+greymoor_20b	greymoor_07;greymoor_20c
+greymoor_20c	greymoor_20b
+greymoor_21	greymoor_13
+greymoor_22	greymoor_15b
+greymoor_24	greymoor_03
+halfway_01	ant_08;greymoor_03
+hang_01	hang_02;song_17
+hang_02	hang_01;hang_03
+hang_03	hang_02;hang_03_top;hang_10;hang_13;hang_15
+hang_03_top	hang_03
+hang_04	hang_06;hang_12
+hang_04_boss	
+hang_06	hang_04;hang_06_bank;hang_06b;hang_07;hang_08
+hang_06_bank	hang_06
+hang_06b	hang_06
+hang_07	cog_dancers;hang_06;song_09;song_11
+hang_08	hang_06;hang_09;hang_10;hang_13;hang_16;hang_17b
+hang_09	hang_08
+hang_10	hang_03;hang_08
+hang_12	hang_04
+hang_13	hang_03;hang_08
+hang_14	hang_16
+hang_15	hang_03
+hang_16	hang_08;hang_14
+hang_17b	hang_08
+last_dive	
+last_dive_return	
+library_01	library_02;library_03;library_04;library_15
+library_02	library_01;song_20b;song_enclave
+library_03	library_01;song_20
+library_04	library_01;library_05;library_08;library_09;library_10;library_13b;library_14;library_16;song_enclave
+library_05	library_04;library_06
+library_06	library_05;library_07
+library_07	library_06;library_08;library_09;shadow_22
+library_08	library_04;library_07
+library_09	library_04;library_07
+library_10	library_04;library_12b
+library_11	bellway_city;library_11b;library_12;library_13
+library_11b	library_11;under_17
+library_12	library_11;library_12b;organ_01
+library_12b	library_10;library_12
+library_13	library_11;library_13b;song_20
+library_13b	library_04;library_13
+library_14	library_04
+library_15	library_01
+library_16	library_04
+memory_ant_queen	
+memory_coral_tower	
+memory_first_sinner	
+memory_needolin	
+memory_red	
+memory_silk_heart_bellbeast	
+memory_silk_heart_lacetower	
+memory_silk_heart_wardboss	
+menu_credits	
+menu_title	
+mosstown_01	bone_05;bone_05b;bone_11;mosstown_02
+mosstown_02	aspid_01;bone_05b;mosstown_01;mosstown_02c
+mosstown_02c	mosstown_02
+mosstown_03	bone_06;shellwood_03;shellwood_25
+opening_sequence	
+opening_sequence_act3	
+organ_01	dust_09;library_12
+peak_01	peak_02;peak_07;slab_06;slab_13;slab_15;slab_16
+peak_02	peak_01;peak_04d;peak_05e;peak_10
+peak_04	bellway_peak;peak_04d
+peak_04c	bellway_peak
+peak_04d	peak_02;peak_04
+peak_05	bellway_peak;peak_05c;peak_08
+peak_05c	peak_05;peak_05e
+peak_05d	peak_08;peak_mask_maker
+peak_05e	peak_02;peak_05c;peak_06b
+peak_06	peak_06b
+peak_06b	peak_05e;peak_06
+peak_07	peak_01;peak_08b
+peak_08	peak_05;peak_05d;peak_08b
+peak_08b	peak_07;peak_08;peak_12
+peak_10	peak_02
+peak_12	peak_08b
+peak_mask_maker	peak_05d
+permadeath	
+pre_menu_intro	
+quit_to_menu	
+room_caravan_interior	greymoor_08
+room_caravan_interior_travel	
+room_caravan_spa	
+room_crowcourt	greymoor_15b;room_crowcourt_02
+room_crowcourt_02	room_crowcourt
+room_diving_bell	dock_12
+room_diving_bell_abyss	abyss_03
+room_diving_bell_abyss_fixed	abyss_03
+room_forge	bone_east_12;dock_02;dock_04
+room_huntress	aqueduct_04
+room_pinstress	coral_34
+room_witch	shellwood_witch
+shadow_01	aqueduct_04;shadow_14;shadow_15;shadow_16;shadow_18;shadow_26
+shadow_02	shadow_03;shadow_04b;shadow_14;shadow_23;shadow_26
+shadow_03	shadow_02;shadow_09;shadow_21
+shadow_04	bellway_shadow;shadow_04b;shadow_20
+shadow_04b	shadow_02;shadow_04
+shadow_05	dust_06;shadow_09
+shadow_08	shadow_10;shadow_27
+shadow_09	shadow_03;shadow_05;shadow_28;shadow_weavehome
+shadow_10	shadow_08;shadow_16;shadow_19
+shadow_11	shadow_13;shadow_26
+shadow_12	shadow_18;shadow_19
+shadow_13	shadow_11
+shadow_14	shadow_01;shadow_02
+shadow_15	shadow_01
+shadow_16	shadow_01;shadow_10
+shadow_18	shadow_01;shadow_12;shadow_bilehaven_room
+shadow_19	shadow_10;shadow_12;shadow_24;shadow_25
+shadow_20	shadow_04;shadow_22
+shadow_21	shadow_03
+shadow_22	library_07;shadow_20
+shadow_23	bay_04;shadow_02
+shadow_24	shadow_19
+shadow_25	shadow_19
+shadow_26	shadow_01;shadow_02;shadow_11;shadow_27
+shadow_27	shadow_08;shadow_26
+shadow_28	shadow_09
+shadow_bilehaven_room	shadow_18
+shadow_weavehome	shadow_09
+shellgrave	shellwood_04b
+shellwood_01	belltown_07;belltown_room_shellwood;shellwood_01b;shellwood_02
+shellwood_01b	shellwood_01;shellwood_02;shellwood_13;shellwood_15;shellwood_20
+shellwood_02	shellwood_01;shellwood_01b;shellwood_16;shellwood_witch
+shellwood_03	mosstown_03;shellwood_04b;shellwood_10;shellwood_14;shellwood_16;shellwood_19
+shellwood_04b	shellgrave;shellwood_03;shellwood_04c;shellwood_08c
+shellwood_04c	shellwood_04b;shellwood_08
+shellwood_08	bellshrine_03;coral_19;shellwood_04c
+shellwood_08c	aspid_01;shellwood_04b
+shellwood_10	shellwood_03;shellwood_11;shellwood_18;shellwood_20;shellwood_26
+shellwood_11	shellwood_10
+shellwood_11b	shellwood_22
+shellwood_11b_memory	
+shellwood_13	belltown_04;shellwood_01b;shellwood_18
+shellwood_14	shellwood_03
+shellwood_15	belltown_04;shellwood_01b
+shellwood_16	shellwood_02;shellwood_03
+shellwood_18	shellwood_10;shellwood_13;shellwood_26
+shellwood_19	bellshrine_03;shellwood_03
+shellwood_20	shellwood_01b;shellwood_10
+shellwood_22	shellwood_11b;under_27
+shellwood_25	mosstown_03;shellwood_25b
+shellwood_25b	shellwood_25
+shellwood_26	shellwood_10;shellwood_18
+shellwood_witch	room_witch;shellwood_02
+slab_01	slab_02;song_04
+slab_02	slab_01;slab_03
+slab_03	slab_02;slab_04;slab_05;slab_07;slab_08;slab_12;slab_13;slab_14;slab_15;slab_16;slab_17;slab_18;slab_19b;slab_20;slab_23
+slab_04	slab_03;slab_05;slab_13;slab_cell_quiet
+slab_05	slab_03;slab_04;slab_06
+slab_06	peak_01;slab_05;slab_cell_quiet
+slab_07	slab_03
+slab_08	slab_03;slab_cell_quiet
+slab_10b	slab_10c
+slab_10c	slab_10b;slab_19b
+slab_12	slab_03
+slab_13	peak_01;slab_03;slab_04;slab_cell
+slab_14	slab_03;slab_15
+slab_15	peak_01;slab_03;slab_14;slab_16
+slab_16	peak_01;slab_03;slab_15;slab_16b;slab_22
+slab_16b	slab_16
+slab_17	slab_03
+slab_18	slab_03;slab_21
+slab_19b	slab_03;slab_10c
+slab_20	slab_03
+slab_21	slab_18;slab_22;slab_23
+slab_22	slab_16;slab_21
+slab_23	slab_03;slab_21;slab_cell_creature;slab_cell_quiet
+slab_cell	slab_13
+slab_cell_creature	slab_23
+slab_cell_quiet	slab_08;slab_23
+song_01	song_01b;song_01c;under_07b
+song_01b	song_01;song_02;song_03
+song_01c	song_01;song_19_entrance
+song_02	song_01b;song_05
+song_03	song_01b;song_04
+song_04	slab_01;song_03;song_10;song_12
+song_05	song_02;song_07;song_11;song_18;song_27;ward_01
+song_07	song_05
+song_08	song_12
+song_09	cog_05;hang_07;song_09b
+song_09b	song_09;song_11
+song_10	song_04;song_11
+song_11	hang_07;song_05;song_09b;song_10;song_13;song_15;song_17
+song_12	song_04;song_08;song_13;song_14;song_15;song_26;song_28
+song_13	song_11;song_12
+song_14	song_12
+song_15	song_11;song_12
+song_17	hang_01;song_11
+song_18	song_05;song_27
+song_19_entrance	coral_10;song_01c;under_01
+song_20	bellway_city;library_03;library_13;song_20b;song_24;song_27
+song_20b	cog_06;library_02;song_20;song_25;song_29
+song_24	song_20
+song_25	arborium_01;cog_10_destroyed;cog_dancers;song_20b;song_enclave
+song_26	song_12
+song_27	song_05;song_18;song_20
+song_28	song_12
+song_29	song_20b
+song_enclave	bellshrine_enclave;library_02;library_04;song_25;song_enclave_tube
+song_enclave_tube	song_enclave
+song_tower_01	tube_hub
+song_tower_destroyed	cog_09_destroyed;cradle_01_destroyed
+sprintmaster_cave	bone_east_18b
+tube_hub	cradle_01;cradle_03;song_tower_01
+tut_01	bonetown;tut_01b;tut_02;tut_03
+tut_01b	tut_01;weave_04
+tut_02	tut_01
+tut_03	bonetown;tut_01;tut_04
+tut_04	tut_03;tut_05
+tut_05	tut_04
+under_01	song_19_entrance;under_01b;under_27
+under_01b	under_01;under_02
+under_02	under_01b;under_03b;under_07;under_07c;under_14;under_16
+under_03	under_03c
+under_03b	under_02;under_03c
+under_03c	under_03;under_03b;under_04
+under_03d	under_04
+under_04	under_03c;under_03d;under_05
+under_05	under_04;under_06;under_10;under_11;under_12;under_23
+under_06	under_05;under_07;under_08
+under_07	under_02;under_06;under_07c
+under_07b	song_01;under_07c
+under_07c	under_02;under_07;under_07b
+under_08	under_06;ward_02
+under_10	under_05;under_13
+under_11	under_05;under_13
+under_12	under_05
+under_13	under_10;under_11;under_17;under_18;under_19;under_21;under_22
+under_14	under_02
+under_16	under_02
+under_17	library_11b;under_13;under_18;under_20;ward_06
+under_18	under_13;under_17;under_19c
+under_19	under_13;under_19c
+under_19b	under_19c
+under_19c	under_18;under_19;under_19b
+under_20	under_17
+under_21	under_13
+under_22	under_13
+under_23	under_05;wisp_09
+under_27	shellwood_22;under_01
+ward_01	song_05;ward_02;ward_02b;ward_03;ward_04;ward_05
+ward_02	under_08;ward_01;ward_02b
+ward_02_boss	
+ward_02b	ward_01;ward_02
+ward_03	ward_01;ward_06;ward_07;ward_09
+ward_04	ward_01
+ward_05	ward_01
+ward_06	under_17;ward_03
+ward_07	ward_03
+ward_09	ward_03
+weave_02	weave_04;weave_07;weave_10;weave_11;weave_12;weave_13
+weave_03	weave_07
+weave_04	tut_01b;weave_02
+weave_05b	weave_08
+weave_07	weave_02;weave_03
+weave_08	weave_05b;weave_13
+weave_10	weave_02
+weave_11	weave_02;weave_14
+weave_12	weave_02
+weave_13	weave_02;weave_08
+weave_14	weave_11
+wisp_02	belltown_08;wisp_04;wisp_05
+wisp_03	belltown_room_doctor;greymoor_06;wisp_06
+wisp_04	greymoor_06;wisp_02;wisp_08
+wisp_05	wisp_02;wisp_09
+wisp_06	wisp_03
+wisp_07	wisp_08
+wisp_08	wisp_04;wisp_07
+wisp_09	under_23;wisp_05

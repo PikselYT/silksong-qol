@@ -1,0 +1,8 @@
+bin/
+obj/
+build/
+release/
+*.g.cs
+*.user
+.vs/
+__pycache__/
